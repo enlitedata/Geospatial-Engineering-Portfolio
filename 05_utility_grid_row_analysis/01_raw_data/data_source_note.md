@@ -1,0 +1,1 @@
+Primary feature extraction (substations, 33kV poles, overhead feeders, and corridor building footprints) was digitized directly in EPSG:32644 (WGS 84 / UTM Zone 44N) over high-resolution Google Satellite XYZ imagery.
